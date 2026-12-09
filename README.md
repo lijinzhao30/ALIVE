@@ -112,12 +112,26 @@ ALIVE is trained in two stages:
   <a href="docs/assets/benchmarks-interaction.png"><img src="docs/assets/benchmarks-interaction.gif" alt="Streaming interaction results on IPIBench and FSI-Bench." width="100%"></a>
 </p>
 
+### Evaluation
+
+Evaluate ALIVE on **OVOBench**, **StreamingBench**, **IPIBench**, and **ProactiveVideoQA**:
+
+```bash
+bash Eval_Benchmark/OVOBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/OVOBench
+bash Eval_Benchmark/StreamingBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/StreamingBench
+bash Eval_Benchmark/IPIBench/run.sh --model-path models/ALIVE/ALIVE-8B --image-root data/IPIBench
+bash Eval_Benchmark/ProactiveVideoQA/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/ProactiveVideoQA --judge-model "" --api-base "" --api-key ""
+```
+
+See the [benchmark evaluation guide](Eval_Benchmark/README.md) for dataset preparation and options.
+
 ## TODO
 
 - [x] Paper
 - [x] ALIVE-8B checkpoint
 - [x] Local web inference
-- [ ] Benchmark and evaluation code
+- [x] Public benchmark evaluation code
+- [ ] FSI-Bench
 - [ ] Training data
 
 ## Citation

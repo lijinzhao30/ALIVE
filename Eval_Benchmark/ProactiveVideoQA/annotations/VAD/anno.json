@@ -1,0 +1,2807 @@
+[
+  {
+    "video": "Explosion022_x264.mp4",
+    "question_id": "Explosion022_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The machine exploded, emitting a large amount of sparks and smoke.",
+        "related_timespan": [
+          74.33,
+          80.67
+        ],
+        "reply_timespan": [
+          74.33,
+          81.67
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 119.8
+  },
+  {
+    "video": "Arrest030_x264.mp4",
+    "question_id": "Arrest030_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Two armed police officers broke into the door.",
+        "related_timespan": [
+          184.5,
+          240.0
+        ],
+        "reply_timespan": [
+          184.5,
+          241.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 288.06666666666666
+  },
+  {
+    "video": "Explosion017_x264.mp4",
+    "question_id": "Explosion017_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A fire started on a motorbike in a gas station.",
+        "related_timespan": [
+          33.0,
+          48.0
+        ],
+        "reply_timespan": [
+          33.0,
+          49.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 54.766666666666666
+  },
+  {
+    "video": "Explosion036_x264.mp4",
+    "question_id": "Explosion036_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "An explosion occurred at the manhole cover next to the wall, and white smoke filled the entire site.",
+        "related_timespan": [
+          65.0,
+          69.0
+        ],
+        "reply_timespan": [
+          65.0,
+          70.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 177.56666666666666
+  },
+  {
+    "video": "Burglary035_x264.mp4",
+    "question_id": "Burglary035_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man broke the window and opened the door for another man to enter the house.",
+        "related_timespan": [
+          0.03,
+          58.0
+        ],
+        "reply_timespan": [
+          0.03,
+          59.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 135.0
+  },
+  {
+    "video": "RoadAccidents132_x264.mp4",
+    "question_id": "RoadAccidents132_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "When a white car turned, a motorcycle rushed over and the motorcycle driver was hit on the sidewalk.",
+        "related_timespan": [
+          7.33,
+          10.67
+        ],
+        "reply_timespan": [
+          7.33,
+          11.67
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 62.06666666666667
+  },
+  {
+    "video": "RoadAccidents125_x264.mp4",
+    "question_id": "RoadAccidents125_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A black car collided with a straight black car while turning at a traffic light",
+        "related_timespan": [
+          16.33,
+          20.0
+        ],
+        "reply_timespan": [
+          16.33,
+          21.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 59.03333333333333
+  },
+  {
+    "video": "Shoplifting016_x264.mp4",
+    "question_id": "Shoplifting016_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The woman opened the skirt with her hands, then stuffed the rectangular box into the skirt and sandwiched it with her legs.",
+        "related_timespan": [
+          21.0,
+          24.0
+        ],
+        "reply_timespan": [
+          21.0,
+          25.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 49.43333333333333
+  },
+  {
+    "video": "Explosion016_x264.mp4",
+    "question_id": "Explosion016_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "An explosion occurred in the distant building, and white smoke came out after a burst of fire.",
+        "related_timespan": [
+          6.0,
+          15.0
+        ],
+        "reply_timespan": [
+          6.0,
+          16.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 32.1
+  },
+  {
+    "video": "Arrest024_x264.mp4",
+    "question_id": "Arrest024_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The white car stopped. A man in white opened the passenger door and came out and crawled forward for a distance before stopping. Another man in white jumped out of the white car and lay motionless on the ground. The police checked the condition of the men and arrested them.",
+        "related_timespan": [
+          33.5,
+          103.5
+        ],
+        "reply_timespan": [
+          33.5,
+          104.5
+        ],
+        "num_captions": 5
+      }
+    ],
+    "duration": 120.96666666666667
+  },
+  {
+    "video": "Arson022_x264.mp4",
+    "question_id": "Arson022_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man light the Christmas tree and successfully lit it.",
+        "related_timespan": [
+          116.67,
+          133.33
+        ],
+        "reply_timespan": [
+          116.67,
+          134.33
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 288.0
+  },
+  {
+    "video": "Shooting028_x264.mp4",
+    "question_id": "Shooting028_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man in red entered a shop and pointed a gun to the men in the counter. The man in the counter shot him and the man in red fell down.",
+        "related_timespan": [
+          9.5,
+          18.5
+        ],
+        "reply_timespan": [
+          9.5,
+          19.5
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 63.266666666666666
+  },
+  {
+    "video": "Shooting022_x264.mp4",
+    "question_id": "Shooting022_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in red took out his gun and shot at the striped man. At the same time, the four people sitting on the bench in the front stood up and hid in the corner of the room.",
+        "related_timespan": [
+          95.0,
+          110.0
+        ],
+        "reply_timespan": [
+          95.0,
+          111.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 151.8
+  },
+  {
+    "video": "Arrest001_x264.mp4",
+    "question_id": "Arrest001_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Two policemen entered the room and arrested a man in white shirts.",
+        "related_timespan": [
+          39.5,
+          49.5
+        ],
+        "reply_timespan": [
+          39.5,
+          50.5
+        ],
+        "num_captions": 3
+      }
+    ],
+    "duration": 79.13333333333334
+  },
+  {
+    "video": "Robbery137_x264.mp4",
+    "question_id": "Robbery137_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Two men in black threatened two clerks and walked to the cashier to operate.",
+        "related_timespan": [
+          4.5,
+          65.0
+        ],
+        "reply_timespan": [
+          4.5,
+          66.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 73.1
+  },
+  {
+    "video": "RoadAccidents001_x264.mp4",
+    "question_id": "RoadAccidents001_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A car knocked a motorcycle rider wearing blue clothes and black vest into the yard next to the road",
+        "related_timespan": [
+          7.0,
+          10.0
+        ],
+        "reply_timespan": [
+          7.0,
+          11.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 45.53333333333333
+  },
+  {
+    "video": "Shooting034_x264.mp4",
+    "question_id": "Shooting034_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man got off his car on the road raised his pistol and ran forward",
+        "related_timespan": [
+          32.0,
+          35.0
+        ],
+        "reply_timespan": [
+          32.0,
+          36.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 46.96666666666667
+  },
+  {
+    "video": "Arson011_x264.mp4",
+    "question_id": "Arson011_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man entered the elevator and kept lighting the camera on a corner of the elevator with a lighter.",
+        "related_timespan": [
+          5.0,
+          14.0
+        ],
+        "reply_timespan": [
+          5.0,
+          15.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 42.2
+  },
+  {
+    "video": "Explosion033_x264.mp4",
+    "question_id": "Explosion033_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "An explosion occurred in a factory, black smoke filled the air, and then a huge red flame ignited",
+        "related_timespan": [
+          51.67,
+          105.2
+        ],
+        "reply_timespan": [
+          51.67,
+          105.13
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 105.13333333333334
+  },
+  {
+    "video": "Shooting010_x264.mp4",
+    "question_id": "Shooting010_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man also came to the car, and the man in the car shot him with a pistol.",
+        "related_timespan": [
+          36.5,
+          42.0
+        ],
+        "reply_timespan": [
+          36.5,
+          43.0
+        ],
+        "num_captions": 3
+      }
+    ],
+    "duration": 88.03333333333333
+  },
+  {
+    "video": "Vandalism017_x264.mp4",
+    "question_id": "Vandalism017_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man threw something at the door and broke the glass of it.",
+        "related_timespan": [
+          9.0,
+          11.0
+        ],
+        "reply_timespan": [
+          9.0,
+          12.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 33.7
+  },
+  {
+    "video": "Shoplifting028_x264.mp4",
+    "question_id": "Shoplifting028_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The woman took a cup from the shelf and put it into her bag, then reached out and fumbled for a while.",
+        "related_timespan": [
+          19.0,
+          28.0
+        ],
+        "reply_timespan": [
+          19.0,
+          29.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 45.233333333333334
+  },
+  {
+    "video": "Stealing062_x264.mp4",
+    "question_id": "Stealing062_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in patterned clothes left, and the man in blue walked behind the white car and bent over to try to move the things in the car.",
+        "related_timespan": [
+          12.0,
+          35.0
+        ],
+        "reply_timespan": [
+          12.0,
+          36.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 52.0
+  },
+  {
+    "video": "Shoplifting007_x264.mp4",
+    "question_id": "Shoplifting007_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The woman in green clothes went out and the other two women took the opportunity to quickly take clothes from the shelves and put them into their bags",
+        "related_timespan": [
+          18.33,
+          25.33
+        ],
+        "reply_timespan": [
+          18.33,
+          26.33
+        ],
+        "num_captions": 1
+      },
+      {
+        "role": "assistant",
+        "content": "The woman in green clothes went out to get clothes again, while the woman in yellow clothes used her body to block the woman in orange clothes, and she used a blue dress to block herself The woman in orange clothes quickly stuffed the clothes from the shelf into her bag",
+        "related_timespan": [
+          154.33,
+          164.0
+        ],
+        "reply_timespan": [
+          154.33,
+          165.0
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 170.8
+  },
+  {
+    "video": "Vandalism007_x264.mp4",
+    "question_id": "Vandalism007_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man wearing a hat and carrying a black bag kicked three cars parked on the street while running.",
+        "related_timespan": [
+          8.0,
+          25.0
+        ],
+        "reply_timespan": [
+          8.0,
+          26.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 38.2
+  },
+  {
+    "video": "Arrest007_x264.mp4",
+    "question_id": "Arrest007_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Two policemen opened the door to the room and shined flashlights on the man.",
+        "related_timespan": [
+          51.0,
+          72.0
+        ],
+        "reply_timespan": [
+          51.0,
+          73.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 104.8
+  },
+  {
+    "video": "Shooting004_x264.mp4",
+    "question_id": "Shooting004_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Woman was shot and fell to the ground",
+        "related_timespan": [
+          16.67,
+          22.0
+        ],
+        "reply_timespan": [
+          16.67,
+          23.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 59.766666666666666
+  },
+  {
+    "video": "Shooting033_x264.mp4",
+    "question_id": "Shooting033_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man got off the motorcycle and grabbed the woman's things, then dragged the woman down and ran away.",
+        "related_timespan": [
+          56.0,
+          66.67
+        ],
+        "reply_timespan": [
+          56.0,
+          67.67
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 121.0
+  },
+  {
+    "video": "Shoplifting021_x264.mp4",
+    "question_id": "Shoplifting021_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man walked to the window with the box containing the earrings, climbed on a stool and placed it on the counter outside the window. Upon seeing this, the woman hurriedly reached out and stole some money from the cashier and put it in her pocket.",
+        "related_timespan": [
+          69.0,
+          74.0
+        ],
+        "reply_timespan": [
+          69.0,
+          75.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 118.36666666666666
+  },
+  {
+    "video": "Fighting042_x264.mp4",
+    "question_id": "Fighting042_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man wearing a hat approaches and fights with the security guard",
+        "related_timespan": [
+          9.67,
+          40.0
+        ],
+        "reply_timespan": [
+          9.67,
+          41.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 74.56666666666666
+  },
+  {
+    "video": "Shooting019_x264.mp4",
+    "question_id": "Shooting019_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A gun shot is happening on the street.",
+        "related_timespan": [
+          34.0,
+          48.5
+        ],
+        "reply_timespan": [
+          34.0,
+          49.5
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 91.86666666666666
+  },
+  {
+    "video": "Vandalism028_x264.mp4",
+    "question_id": "Vandalism028_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in clothes and hat poured the liquid in his hand on the hood of the black car, and then walked towards the rear of the car while pouring it",
+        "related_timespan": [
+          61.0,
+          66.0
+        ],
+        "reply_timespan": [
+          61.0,
+          67.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 149.83333333333334
+  },
+  {
+    "video": "RoadAccidents131_x264.mp4",
+    "question_id": "RoadAccidents131_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "At the intersection, a black car going straight collided with a black car going straight on the other road.",
+        "related_timespan": [
+          6.0,
+          8.0
+        ],
+        "reply_timespan": [
+          6.0,
+          9.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 50.8
+  },
+  {
+    "video": "Fighting018_x264.mp4",
+    "question_id": "Fighting018_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man robbed a woman and then they started fighting. At last, the woman hit the man to the ground and ran away.",
+        "related_timespan": [
+          2.67,
+          14.0
+        ],
+        "reply_timespan": [
+          2.67,
+          15.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 46.3
+  },
+  {
+    "video": "Arrest039_x264.mp4",
+    "question_id": "Arrest039_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man in black police uniform rushed in and shot the man in black, who was lying on the ground.",
+        "related_timespan": [
+          240.5,
+          344.5
+        ],
+        "reply_timespan": [
+          240.5,
+          345.5
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 527.8333333333334
+  },
+  {
+    "video": "Shoplifting044_x264.mp4",
+    "question_id": "Shoplifting044_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man next to the coffee table looked around and put a laptop on the coffee table into his bag when no one was paying attention.",
+        "related_timespan": [
+          369.0,
+          375.0
+        ],
+        "reply_timespan": [
+          369.0,
+          376.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 485.1666666666667
+  },
+  {
+    "video": "Arson035_x264.mp4",
+    "question_id": "Arson035_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man set the car on fire and caught fire himself.",
+        "related_timespan": [
+          20.0,
+          30.0
+        ],
+        "reply_timespan": [
+          20.0,
+          31.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 47.9
+  },
+  {
+    "video": "Shoplifting001_x264.mp4",
+    "question_id": "Shoplifting001_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in orange clothes closed the computer and hid it in his clothes and walked away.",
+        "related_timespan": [
+          51.67,
+          66.67
+        ],
+        "reply_timespan": [
+          51.67,
+          67.67
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 144.8
+  },
+  {
+    "video": "Explosion010_x264.mp4",
+    "question_id": "Explosion010_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "An explosion occurred in the distance, accompanied by a large amount of smoke and fire.",
+        "related_timespan": [
+          9.5,
+          36.0
+        ],
+        "reply_timespan": [
+          9.5,
+          37.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 83.26666666666667
+  },
+  {
+    "video": "Shooting008_x264.mp4",
+    "question_id": "Shooting008_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "One man is shooting with a pistol when lying on the ground.",
+        "related_timespan": [
+          2.5,
+          10.5
+        ],
+        "reply_timespan": [
+          2.5,
+          11.5
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 54.166666666666664
+  },
+  {
+    "video": "Shoplifting022_x264.mp4",
+    "question_id": "Shoplifting022_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The boy took a box of snacks from the shelf and hid it in his clothes.",
+        "related_timespan": [
+          9.0,
+          14.0
+        ],
+        "reply_timespan": [
+          9.0,
+          15.0
+        ],
+        "num_captions": 1
+      },
+      {
+        "role": "assistant",
+        "content": "The boy squatted for a moment, stepped forward and took a box of things from the bottom of the shelf, and hid it in his clothes;",
+        "related_timespan": [
+          48.0,
+          52.0
+        ],
+        "reply_timespan": [
+          48.0,
+          53.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 73.03333333333333
+  },
+  {
+    "video": "Shooting043_x264.mp4",
+    "question_id": "Shooting043_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man in red clothes raised a gun towards the man in black clothes",
+        "related_timespan": [
+          31.5,
+          41.0
+        ],
+        "reply_timespan": [
+          31.5,
+          42.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 62.46666666666667
+  },
+  {
+    "video": "Abuse030_x264.mp4",
+    "question_id": "Abuse030_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man started to hit the dog, but the dog hid",
+        "related_timespan": [
+          42.5,
+          45.33
+        ],
+        "reply_timespan": [
+          42.5,
+          46.33
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 51.46666666666667
+  },
+  {
+    "video": "Burglary037_x264.mp4",
+    "question_id": "Burglary037_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "An African-American man wearing a white coat entered the room and jumped behind the bar.",
+        "related_timespan": [
+          8.0,
+          13.0
+        ],
+        "reply_timespan": [
+          8.0,
+          14.0
+        ],
+        "num_captions": 1
+      },
+      {
+        "role": "assistant",
+        "content": "Another African-American man wearing a white shirt entered the room, stood in front of the bar and urged the man inside. The man also jumped out of the bar and left on his own.",
+        "related_timespan": [
+          18.0,
+          60.0
+        ],
+        "reply_timespan": [
+          18.0,
+          61.0
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 64.0
+  },
+  {
+    "video": "Arson041_x264.mp4",
+    "question_id": "Arson041_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man came to the door and sprinkled gasoline, mainly in front of the door. The man lit the fire and left. The gasoline exploded and the flames flooded the entire corridor.",
+        "related_timespan": [
+          71.0,
+          120.5
+        ],
+        "reply_timespan": [
+          71.0,
+          121.5
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 125.13333333333334
+  },
+  {
+    "video": "Burglary005_x264.mp4",
+    "question_id": "Burglary005_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man kicked open the door and entered the room, and another lookout man also entered the room.",
+        "related_timespan": [
+          157.0,
+          168.0
+        ],
+        "reply_timespan": [
+          157.0,
+          169.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 257.6333333333333
+  },
+  {
+    "video": "Shooting002_x264.mp4",
+    "question_id": "Shooting002_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Five people fighting with each other.",
+        "related_timespan": [
+          34.0,
+          36.67
+        ],
+        "reply_timespan": [
+          34.0,
+          37.67
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 40.2
+  },
+  {
+    "video": "Burglary033_x264.mp4",
+    "question_id": "Burglary033_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A young white man wearing a black coat was groping in front of the door and trying to open it.",
+        "related_timespan": [
+          2.0,
+          11.0
+        ],
+        "reply_timespan": [
+          2.0,
+          12.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 41.96666666666667
+  },
+  {
+    "video": "RoadAccidents121_x264.mp4",
+    "question_id": "RoadAccidents121_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A black car was hit by a white car while passing through the alley, and a woman was also knocked to the ground.",
+        "related_timespan": [
+          11.0,
+          13.0
+        ],
+        "reply_timespan": [
+          11.0,
+          14.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 61.166666666666664
+  },
+  {
+    "video": "RoadAccidents011_x264.mp4",
+    "question_id": "RoadAccidents011_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A blue car collided with a yellow car",
+        "related_timespan": [
+          8.67,
+          10.0
+        ],
+        "reply_timespan": [
+          8.67,
+          11.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 71.96666666666667
+  },
+  {
+    "video": "Assault011_x264.mp4",
+    "question_id": "Assault011_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Three men beat a man with sticks until someone came out to break up the fight.",
+        "related_timespan": [
+          12.5,
+          32.0
+        ],
+        "reply_timespan": [
+          12.5,
+          33.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 76.26666666666667
+  },
+  {
+    "video": "Shooting026_x264.mp4",
+    "question_id": "Shooting026_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in the white shirt turned around and raised his gun, took two steps forward and then fired. The man in the white shirt walked to the left side of the road, turning back and shooting from time to time.",
+        "related_timespan": [
+          6.5,
+          20.0
+        ],
+        "reply_timespan": [
+          6.5,
+          21.0
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 46.766666666666666
+  },
+  {
+    "video": "Arson016_x264.mp4",
+    "question_id": "Arson016_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The newspaper on the seat has been burning and smoking",
+        "related_timespan": [
+          33.33,
+          59.87
+        ],
+        "reply_timespan": [
+          33.33,
+          59.83
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 59.833333333333336
+  },
+  {
+    "video": "Arson010_x264.mp4",
+    "question_id": "Arson010_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Two people broke the window of a van with a stick, set it on fire, and fleed with a motorcycle.",
+        "related_timespan": [
+          19.5,
+          41.0
+        ],
+        "reply_timespan": [
+          19.5,
+          42.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 105.3
+  },
+  {
+    "video": "Shooting048_x264.mp4",
+    "question_id": "Shooting048_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man in a blue hood broke in with a gun and shot at the man in white clothes.",
+        "related_timespan": [
+          47.0,
+          57.67
+        ],
+        "reply_timespan": [
+          47.0,
+          58.67
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 91.36666666666666
+  },
+  {
+    "video": "Shooting046_x264.mp4",
+    "question_id": "Shooting046_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in blue plaid shirt took out a gun and pointed at the man in black clothes",
+        "related_timespan": [
+          133.5,
+          141.0
+        ],
+        "reply_timespan": [
+          133.5,
+          142.0
+        ],
+        "num_captions": 1
+      },
+      {
+        "role": "assistant",
+        "content": "The man next to him took out his gun and shot around",
+        "related_timespan": [
+          158.67,
+          169.6
+        ],
+        "reply_timespan": [
+          158.67,
+          169.6
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 169.6
+  },
+  {
+    "video": "Burglary032_x264.mp4",
+    "question_id": "Burglary032_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man walked around the room and stopped at the cabinet and desk inside. He kept rummaging around the desk for items.",
+        "related_timespan": [
+          43.0,
+          123.0
+        ],
+        "reply_timespan": [
+          43.0,
+          124.0
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 526.5
+  },
+  {
+    "video": "Shooting021_x264.mp4",
+    "question_id": "Shooting021_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man opened the door of the white car, and the person sitting in the car shot at the man. The person sitting in the car came out and kept shooting at the door while running towards the garage door.",
+        "related_timespan": [
+          16.0,
+          21.0
+        ],
+        "reply_timespan": [
+          16.0,
+          22.0
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 42.5
+  },
+  {
+    "video": "Shooting032_x264.mp4",
+    "question_id": "Shooting032_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in the hat pointed a gun at the person lying on the ground.",
+        "related_timespan": [
+          266.5,
+          273.5
+        ],
+        "reply_timespan": [
+          266.5,
+          274.5
+        ],
+        "num_captions": 3
+      }
+    ],
+    "duration": 722.7
+  },
+  {
+    "video": "Robbery106_x264.mp4",
+    "question_id": "Robbery106_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man pointed a gun at another man and forced him to give his phone.",
+        "related_timespan": [
+          16.0,
+          20.0
+        ],
+        "reply_timespan": [
+          16.0,
+          21.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 39.9
+  },
+  {
+    "video": "Fighting047_x264.mp4",
+    "question_id": "Fighting047_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "One person pushed another person to the ground",
+        "related_timespan": [
+          6.67,
+          61.0
+        ],
+        "reply_timespan": [
+          6.67,
+          62.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 148.63333333333333
+  },
+  {
+    "video": "Explosion043_x264.mp4",
+    "question_id": "Explosion043_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A house in the distance exploded, a large amount of gray smoke filled the air, and many people ran away",
+        "related_timespan": [
+          148.67,
+          153.33
+        ],
+        "reply_timespan": [
+          148.67,
+          154.33
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 254.86666666666667
+  },
+  {
+    "video": "Burglary018_x264.mp4",
+    "question_id": "Burglary018_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man started to pry the door of the house with a knife",
+        "related_timespan": [
+          24.0,
+          35.0
+        ],
+        "reply_timespan": [
+          24.0,
+          36.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 37.5
+  },
+  {
+    "video": "Burglary024_x264.mp4",
+    "question_id": "Burglary024_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "Rifled through the drawers and side cabinets and took away two items similar to hard drives.",
+        "related_timespan": [
+          2.0,
+          41.0
+        ],
+        "reply_timespan": [
+          2.0,
+          42.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 120.16666666666667
+  },
+  {
+    "video": "Robbery048_x264.mp4",
+    "question_id": "Robbery048_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in a suit who was hijacked broke free and ran into the store",
+        "related_timespan": [
+          15.0,
+          31.0
+        ],
+        "reply_timespan": [
+          15.0,
+          32.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 46.96666666666667
+  },
+  {
+    "video": "Shooting013_x264.mp4",
+    "question_id": "Shooting013_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man shot with a gun at the frond door of a house and ran away.",
+        "related_timespan": [
+          28.67,
+          31.5
+        ],
+        "reply_timespan": [
+          28.67,
+          32.5
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 35.766666666666666
+  },
+  {
+    "video": "Shooting007_x264.mp4",
+    "question_id": "Shooting007_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "There is a man in blue shooting with a pistol.",
+        "related_timespan": [
+          1.5,
+          5.5
+        ],
+        "reply_timespan": [
+          1.5,
+          6.5
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 47.666666666666664
+  },
+  {
+    "video": "Shoplifting034_x264.mp4",
+    "question_id": "Shoplifting034_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The woman puts a box between her legs behind her back",
+        "related_timespan": [
+          245.0,
+          249.0
+        ],
+        "reply_timespan": [
+          245.0,
+          250.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 397.9
+  },
+  {
+    "video": "Shooting047_x264.mp4",
+    "question_id": "Shooting047_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in white was shot and fell to the ground",
+        "related_timespan": [
+          72.0,
+          130.0
+        ],
+        "reply_timespan": [
+          72.0,
+          131.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 276.23333333333335
+  },
+  {
+    "video": "RoadAccidents009_x264.mp4",
+    "question_id": "RoadAccidents009_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A black car hit a group of bicycles",
+        "related_timespan": [
+          7.0,
+          8.0
+        ],
+        "reply_timespan": [
+          7.0,
+          9.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 30.6
+  },
+  {
+    "video": "Abuse028_x264.mp4",
+    "question_id": "Abuse028_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A black dog ran towards the fence and was hit by the postman with a stick.",
+        "related_timespan": [
+          5.5,
+          8.0
+        ],
+        "reply_timespan": [
+          5.5,
+          9.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 47.06666666666667
+  },
+  {
+    "video": "RoadAccidents019_x264.mp4",
+    "question_id": "RoadAccidents019_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A motorcycle carrying two people hit a moving black car, and the two people on the motorcycle were knocked away.",
+        "related_timespan": [
+          25.0,
+          30.0
+        ],
+        "reply_timespan": [
+          25.0,
+          31.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 43.8
+  },
+  {
+    "video": "Stealing079_x264.mp4",
+    "question_id": "Stealing079_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in the striped shirt walked to the middle of the black iron gate of the yard and opened it. He tried to steal a motorcycle but was stopped by the man with a shovel.",
+        "related_timespan": [
+          85.0,
+          150.0
+        ],
+        "reply_timespan": [
+          85.0,
+          151.0
+        ],
+        "num_captions": 4
+      }
+    ],
+    "duration": 194.86666666666667
+  },
+  {
+    "video": "Explosion039_x264.mp4",
+    "question_id": "Explosion039_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "An explosion occurred in a restaurant, and the items on the table were shaken to the ground",
+        "related_timespan": [
+          2.0,
+          5.0
+        ],
+        "reply_timespan": [
+          2.0,
+          6.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 33.266666666666666
+  },
+  {
+    "video": "Vandalism036_x264.mp4",
+    "question_id": "Vandalism036_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man overturned the shelves in a store.",
+        "related_timespan": [
+          18.0,
+          26.0
+        ],
+        "reply_timespan": [
+          18.0,
+          27.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 48.1
+  },
+  {
+    "video": "Shoplifting039_x264.mp4",
+    "question_id": "Shoplifting039_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in short sleeves took a box of things out of the room.",
+        "related_timespan": [
+          73.0,
+          81.0
+        ],
+        "reply_timespan": [
+          73.0,
+          82.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 93.43333333333334
+  },
+  {
+    "video": "Assault010_x264.mp4",
+    "question_id": "Assault010_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in the white T-shirt came over again, and then hit the man who was knocked down in front with a broom.",
+        "related_timespan": [
+          408.67,
+          431.0
+        ],
+        "reply_timespan": [
+          408.67,
+          432.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 539.2333333333333
+  },
+  {
+    "video": "Shoplifting037_x264.mp4",
+    "question_id": "Shoplifting037_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man put all the necklaces on the table in his hands, got up and ran away",
+        "related_timespan": [
+          38.0,
+          40.0
+        ],
+        "reply_timespan": [
+          38.0,
+          41.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 46.2
+  },
+  {
+    "video": "Shoplifting010_x264.mp4",
+    "question_id": "Shoplifting010_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "At this time, the woman carrying the schoolbag took a few yellow items from the shelf and put them into the schoolbag.",
+        "related_timespan": [
+          25.0,
+          30.67
+        ],
+        "reply_timespan": [
+          25.0,
+          31.67
+        ],
+        "num_captions": 1
+      },
+      {
+        "role": "assistant",
+        "content": "The woman carrying a purple schoolbag put some bags of snacks into the schoolbag.",
+        "related_timespan": [
+          51.67,
+          65.67
+        ],
+        "reply_timespan": [
+          51.67,
+          66.67
+        ],
+        "num_captions": 6
+      }
+    ],
+    "duration": 91.2
+  },
+  {
+    "video": "RoadAccidents016_x264.mp4",
+    "question_id": "RoadAccidents016_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A white car collided with a black car. The black car was hit on the sidewalk. People who were waiting for the bus scattered in all directions.",
+        "related_timespan": [
+          17.67,
+          24.0
+        ],
+        "reply_timespan": [
+          17.67,
+          25.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 73.06666666666666
+  },
+  {
+    "video": "Burglary079_x264.mp4",
+    "question_id": "Burglary079_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A total of five people gathered around the door and cooperated to pry it open. Five people got into the house one after another.",
+        "related_timespan": [
+          258.33,
+          357.0
+        ],
+        "reply_timespan": [
+          258.33,
+          358.0
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 495.1
+  },
+  {
+    "video": "Burglary017_x264.mp4",
+    "question_id": "Burglary017_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man walked into the room and jumped on the counter. He opened the drawer behind the counter and stole something.",
+        "related_timespan": [
+          5.0,
+          20.0
+        ],
+        "reply_timespan": [
+          5.0,
+          21.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 70.43333333333334
+  },
+  {
+    "video": "Shoplifting015_x264.mp4",
+    "question_id": "Shoplifting015_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in white short sleeves came back and put the things on the table into his pants pocket, and then left",
+        "related_timespan": [
+          67.0,
+          72.0
+        ],
+        "reply_timespan": [
+          67.0,
+          73.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 75.2
+  },
+  {
+    "video": "RoadAccidents124_x264.mp4",
+    "question_id": "RoadAccidents124_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": " After losing control, the black car collided with a motorcycle and finally hit the guardrail.",
+        "related_timespan": [
+          8.33,
+          14.0
+        ],
+        "reply_timespan": [
+          8.33,
+          15.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 49.833333333333336
+  },
+  {
+    "video": "Robbery050_x264.mp4",
+    "question_id": "Robbery050_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man in red ran out from behind the white car and threatened the man in the car.",
+        "related_timespan": [
+          16.5,
+          47.0
+        ],
+        "reply_timespan": [
+          16.5,
+          48.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 56.7
+  },
+  {
+    "video": "Burglary021_x264.mp4",
+    "question_id": "Burglary021_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A truck drove backwards, and its rear directly hit the store door.",
+        "related_timespan": [
+          2.0,
+          6.67
+        ],
+        "reply_timespan": [
+          2.0,
+          7.67
+        ],
+        "num_captions": 1
+      },
+      {
+        "role": "assistant",
+        "content": "Two men tried to lift a motorcycle onto a truck The man quickly got into the car",
+        "related_timespan": [
+          28.0,
+          44.67
+        ],
+        "reply_timespan": [
+          28.0,
+          45.67
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 51.233333333333334
+  },
+  {
+    "video": "Shoplifting029_x264.mp4",
+    "question_id": "Shoplifting029_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man in a leather jacket stuffed the clothes into his bag and walked away.",
+        "related_timespan": [
+          34.0,
+          49.0
+        ],
+        "reply_timespan": [
+          34.0,
+          50.0
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 72.53333333333333
+  },
+  {
+    "video": "Explosion008_x264.mp4",
+    "question_id": "Explosion008_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A car exploded, a large amount of dust and smoke spread, and the screen shook and flickered.",
+        "related_timespan": [
+          33.5,
+          41.5
+        ],
+        "reply_timespan": [
+          33.5,
+          42.5
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 58.266666666666666
+  },
+  {
+    "video": "Explosion002_x264.mp4",
+    "question_id": "Explosion002_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The refueling gun and the black car caught fire, and the two ran away quickly.",
+        "related_timespan": [
+          50.0,
+          70.0
+        ],
+        "reply_timespan": [
+          50.0,
+          71.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 133.76666666666668
+  },
+  {
+    "video": "Shoplifting049_x264.mp4",
+    "question_id": "Shoplifting049_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The bearded man reached into the glass cabinet and took out a mobile phone, then put it in his pocket",
+        "related_timespan": [
+          34.0,
+          45.0
+        ],
+        "reply_timespan": [
+          34.0,
+          46.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 71.63333333333334
+  },
+  {
+    "video": "Burglary076_x264.mp4",
+    "question_id": "Burglary076_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The man pried open the door and entered the house.",
+        "related_timespan": [
+          53.0,
+          143.33
+        ],
+        "reply_timespan": [
+          53.0,
+          144.33
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 430.76666666666665
+  },
+  {
+    "video": "Explosion011_x264.mp4",
+    "question_id": "Explosion011_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The white thing emits a lot of white smoke after hitting the bus.",
+        "related_timespan": [
+          26.5,
+          31.5
+        ],
+        "reply_timespan": [
+          26.5,
+          32.5
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 52.36666666666667
+  },
+  {
+    "video": "Explosion004_x264.mp4",
+    "question_id": "Explosion004_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": " Flames erupted from the door. The two people outside the door ran away.",
+        "related_timespan": [
+          2.5,
+          7.5
+        ],
+        "reply_timespan": [
+          2.5,
+          8.5
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 63.4
+  },
+  {
+    "video": "RoadAccidents123_x264.mp4",
+    "question_id": "RoadAccidents123_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "When four people were crossing the road, a motorcycle going straight collided with a black car at the fork in the road, and the motorcycle was thrown out",
+        "related_timespan": [
+          4.33,
+          7.0
+        ],
+        "reply_timespan": [
+          4.33,
+          8.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 33.5
+  },
+  {
+    "video": "Explosion029_x264.mp4",
+    "question_id": "Explosion029_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "The yellow-haired woman touched the oil gun, and the oil gun suddenly exploded and caught fire.",
+        "related_timespan": [
+          61.0,
+          67.33
+        ],
+        "reply_timespan": [
+          61.0,
+          68.33
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 80.33333333333333
+  },
+  {
+    "video": "Explosion028_x264.mp4",
+    "question_id": "Explosion028_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": " An explosion occurred in a distant building and produced smoke, and the glass of the building next to it was shaken.",
+        "related_timespan": [
+          9.33,
+          23.33
+        ],
+        "reply_timespan": [
+          9.33,
+          24.33
+        ],
+        "num_captions": 2
+      }
+    ],
+    "duration": 56.833333333333336
+  },
+  {
+    "video": "Shooting018_x264.mp4",
+    "question_id": "Shooting018_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man pulled out a gun and shot at a hooded man",
+        "related_timespan": [
+          10.5,
+          16.0
+        ],
+        "reply_timespan": [
+          10.5,
+          17.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 59.96666666666667
+  },
+  {
+    "video": "Shoplifting020_x264.mp4",
+    "question_id": "Shoplifting020_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man stole something from the counter and left.",
+        "related_timespan": [
+          78.0,
+          82.0
+        ],
+        "reply_timespan": [
+          78.0,
+          83.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 192.33333333333334
+  },
+  {
+    "video": "Shoplifting027_x264.mp4",
+    "question_id": "Shoplifting027_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man in shorts walked back, reached for something from the table inside the counter, put it into his pants and left",
+        "related_timespan": [
+          36.0,
+          38.67
+        ],
+        "reply_timespan": [
+          36.0,
+          39.67
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 62.43333333333333
+  },
+  {
+    "video": "Explosion020_x264.mp4",
+    "question_id": "Explosion020_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "A man stood next to a black car and communicated with another man. There were a lot of sparks in his pocket, and then the thing fell to the ground.",
+        "related_timespan": [
+          2.0,
+          9.0
+        ],
+        "reply_timespan": [
+          2.0,
+          10.0
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 43.03333333333333
+  },
+  {
+    "video": "Explosion035_x264.mp4",
+    "question_id": "Explosion035_x264.mp4",
+    "conversation": [
+      {
+        "role": "user",
+        "time": 0,
+        "content": "What suspicious or harmful activities, including unlawful, criminal behaviors or destructive accidents, are happening in the video?"
+      }
+    ],
+    "answer": [
+      {
+        "role": "assistant",
+        "content": "There was an explosion in the office. Many papers were rolled up and flew into the air and then fell down. There was gray fog filling the room.",
+        "related_timespan": [
+          8.33,
+          11.67
+        ],
+        "reply_timespan": [
+          8.33,
+          12.67
+        ],
+        "num_captions": 1
+      }
+    ],
+    "duration": 95.5
+  }
+]

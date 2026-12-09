@@ -1,0 +1,13 @@
+outputs/
+**/outputs/
+**/__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+secrets/
+*.key
+env/ffmpeg612/
+env/ffmpeg243/
+env/build-tools/
+env/.build-*/
