@@ -19,7 +19,7 @@ Evaluation and PAUC scoring runner for ALIVE on ProactiveVideoQA (`WEB`, `EGO`, 
 From the repository root:
 
 ```bash
-bash Eval_Benchmark/ProactiveVideoQA/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/ProactiveVideoQA --judge-model "" --api-base "" --api-key ""
+bash Eval/ProactiveVideoQA/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/ProactiveVideoQA --judge-model "" --api-base "" --api-key ""
 ```
 
 Supply your OpenAI-compatible judge model name, API base URL, and API key via `--judge-model`, `--api-base`, and `--api-key` (add `--api-version` if using an Azure OpenAI endpoint, or `--inference-only` to run inference first and score separately with `score_mixed.py`).

@@ -71,7 +71,7 @@ def _tool(name: str) -> str:
     if found:
         return found
     raise FileNotFoundError(
-        f"{name} not found; run Eval_Benchmark/env/install_ffmpeg.sh or set STREAMINGBENCH_{name.upper()}"
+        f"{name} not found; run Eval/env/install_ffmpeg.sh or set STREAMINGBENCH_{name.upper()}"
     )
 
 

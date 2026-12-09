@@ -117,13 +117,13 @@ ALIVE is trained in two stages:
 Evaluate ALIVE on **OVOBench**, **StreamingBench**, **IPIBench**, and **ProactiveVideoQA**:
 
 ```bash
-bash Eval_Benchmark/OVOBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/OVOBench
-bash Eval_Benchmark/StreamingBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/StreamingBench
-bash Eval_Benchmark/IPIBench/run.sh --model-path models/ALIVE/ALIVE-8B --image-root data/IPIBench
-bash Eval_Benchmark/ProactiveVideoQA/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/ProactiveVideoQA --judge-model "" --api-base "" --api-key ""
+bash Eval/OVOBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/OVOBench
+bash Eval/StreamingBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/StreamingBench
+bash Eval/IPIBench/run.sh --model-path models/ALIVE/ALIVE-8B --image-root data/IPIBench
+bash Eval/ProactiveVideoQA/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/ProactiveVideoQA --judge-model "" --api-base "" --api-key ""
 ```
 
-See the [benchmark evaluation guide](Eval_Benchmark/README.md) for dataset preparation and options.
+See the [benchmark evaluation guide](Eval/README.md) for dataset preparation and options.
 
 ## TODO
 

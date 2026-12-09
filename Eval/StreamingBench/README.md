@@ -17,7 +17,7 @@ Evaluation and scoring runner for ALIVE on StreamingBench.
 From the repository root:
 
 ```bash
-bash Eval_Benchmark/StreamingBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/StreamingBench
+bash Eval/StreamingBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/StreamingBench
 ```
 
 Outputs (`predictions_*.json`, `official_stats/`, `metrics.json`) are written to `outputs/StreamingBench/` (override with `--output-root`).

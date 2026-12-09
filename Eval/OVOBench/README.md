@@ -17,7 +17,7 @@ Evaluation and scoring runner for ALIVE on OVO-Bench.
 From the repository root:
 
 ```bash
-bash Eval_Benchmark/OVOBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/OVOBench
+bash Eval/OVOBench/run.sh --model-path models/ALIVE/ALIVE-8B --video-root data/OVOBench
 ```
 
 Outputs (`predictions.json`, `metrics.json`, `metrics.csv`) are written to `outputs/OVOBench/` (override with `--output-root`).

@@ -28,7 +28,7 @@ done
 From the repository root:
 
 ```bash
-bash Eval_Benchmark/IPIBench/run.sh --model-path models/ALIVE/ALIVE-8B --image-root data/IPIBench
+bash Eval/IPIBench/run.sh --model-path models/ALIVE/ALIVE-8B --image-root data/IPIBench
 ```
 
 Outputs (`predictions/`, `official_scores/`, `metrics.json`) are written to `outputs/IPIBench/` (override with `--output-root`).
